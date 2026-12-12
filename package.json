@@ -9,7 +9,7 @@
   "devDependencies": {
     "@types/node": "10.17.19",
     "homebridge": "^1.4.0",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.4",
     "typescript": "^4.4.4"
   },
   "scripts": {
